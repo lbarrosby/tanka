@@ -172,7 +172,7 @@ jobs:
       id-token: write
       attestations: write
     # No `secrets: inherit` needed: auth is pure OIDC/WIF.
-    uses: grafana/shared-workflows/.github/workflows/sign-and-attest.yml@24c4b83e50e74fce9871480681d123fd3c68f4f4 # main
+    uses: grafana/shared-workflows/.github/workflows/sign-and-attest.yml@0719fe7458e1f34acf7fcbab52d90a4eb31b4292 # main
     with:
       image: ${{ needs.merge.outputs.image }}
 
